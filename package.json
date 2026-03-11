@@ -1,0 +1,24 @@
+{
+  "name": "server-node-express-sequelize",
+  "version": "1.0.0",
+  "description": "service backend using sequelize library",
+  "main": "server.js",
+  "scripts": {
+    "test": "npm run test",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "backend",
+    "express",
+    "sequelize"
+  ],
+  "author": "Syiffa Indah",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mysql2": "^3.19.1",
+    "nodemon": "^3.1.14",
+    "sequelize": "^6.37.8",
+    "sequelize-cli": "^6.6.5"
+  }
+}
